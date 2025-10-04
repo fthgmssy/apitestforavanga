@@ -1,0 +1,4 @@
+com/fatihgumussoy/tests/authors/AuthorsApiTest.class
+com/fatihgumussoy/tests/BaseApiTest.class
+com/fatihgumussoy/tests/support/MockServerExtension.class
+com/fatihgumussoy/tests/books/BooksApiTest.class

@@ -1,0 +1,1 @@
+{"total":2,"items":[{"uid":"e3ddc5d98acaac7f63010322f9e3bb3e","name":"com.fatihgumussoy.tests.authors.AuthorsApiTest","statistic":{"failed":0,"broken":0,"skipped":0,"passed":5,"unknown":0,"total":5}},{"uid":"cac6be07d5466f9519a69f17885b0a62","name":"com.fatihgumussoy.tests.books.BooksApiTest","statistic":{"failed":0,"broken":0,"skipped":0,"passed":5,"unknown":0,"total":5}}]}

@@ -1,0 +1,4 @@
+com/fatihgumussoy/api/models/Author.class
+com/fatihgumussoy/api/config/Config.class
+com/fatihgumussoy/api/util/DataGen.class
+com/fatihgumussoy/api/models/Book.class

@@ -1,0 +1,4 @@
+/Users/fatihgumussoy/Downloads/fakerestapi-api-tests-jdk14-mock-v2/src/test/java/com/fatihgumussoy/tests/BaseApiTest.java
+/Users/fatihgumussoy/Downloads/fakerestapi-api-tests-jdk14-mock-v2/src/test/java/com/fatihgumussoy/tests/authors/AuthorsApiTest.java
+/Users/fatihgumussoy/Downloads/fakerestapi-api-tests-jdk14-mock-v2/src/test/java/com/fatihgumussoy/tests/books/BooksApiTest.java
+/Users/fatihgumussoy/Downloads/fakerestapi-api-tests-jdk14-mock-v2/src/test/java/com/fatihgumussoy/tests/support/MockServerExtension.java
